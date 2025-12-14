@@ -1,0 +1,81 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# Dependencies - MUST BE INSTALLED LOCALLY
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+.pnp
+.pnp.js
+
+# Environment variables (local only)
+.env
+.env.local
+.env.*.local
+
+# Expo
+.expo/
+.expo-shared/
+dist/
+web-build/
+expo-env.d.ts
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+
+# Native builds
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.xcarchive
+*.ipa
+*.apk
+android/.gradle/
+android/local.properties
+android/build/
+ios/Pods/
+ios/Podfile.lock
+ios/build/
+
+# Metro
+.metro-health-check*
+
+# Logs
+logs/
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+lerna-debug.log*
+
+# OS
+.DS_Store
+*.pem
+Thumbs.db
+Desktop.ini
+
+# TypeScript
+*.tsbuildinfo
+
+# Testing
+coverage/
+.nyc_output/
+junit.xml
+
+# Build output
+build/
+.next/
+out/
+
+# Misc
+app-example
+.turbo/
+turbo.json
